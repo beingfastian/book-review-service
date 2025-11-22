@@ -1,0 +1,38 @@
+{
+  "books": [
+    {
+      "id": "bmi6hfhm7zzxzll12r",
+      "title": "Science",
+      "author": "Hanzla Iqbal",
+      "description": "Very Good book",
+      "publishedYear": 2025,
+      "createdAt": "2025-11-19T20:56:05.359Z"
+    },
+    {
+      "id": "bmi6hgrftztwy4obwb",
+      "title": "Maths",
+      "author": "Muhammad Iqbal",
+      "description": "",
+      "publishedYear": 2025,
+      "createdAt": "2025-11-19T20:57:04.745Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rmi6hg4ww4gqxy1171",
+      "bookId": "bmi6hfhm7zzxzll12r",
+      "rating": 5,
+      "comment": "Very Good Book",
+      "reviewerName": "Ahmed Iqbal",
+      "createdAt": "2025-11-19T20:56:35.552Z"
+    },
+    {
+      "id": "rmi6hhmwcv1ssyv37j",
+      "bookId": "bmi6hgrftztwy4obwb",
+      "rating": 1,
+      "comment": "Very Poor",
+      "reviewerName": "Ahmed Iqbal",
+      "createdAt": "2025-11-19T20:57:45.516Z"
+    }
+  ]
+}
